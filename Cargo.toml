@@ -1,0 +1,21 @@
+[package]
+name = "lunar-position"
+version = "0.1.0"
+edition = "2024"
+description = "#[no_std] lunar position and Illumination calculator using the Meeus algorithm"
+repository = "https://github.com/FreeMasen/moon-unit"
+license = "MIT"
+
+[dependencies]
+libm = "0.2.16"
+
+[dev-dependencies]
+ratatui = "0.29"
+crossterm = "0.28"
+
+[features]
+default = []
+# Future: CORDIC-based trig backend for targets without FPU
+cordic = []
+
+[lib]
